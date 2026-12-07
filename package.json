@@ -1,0 +1,14 @@
+{
+  "name": "vayu-tri-control-panel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vayu-tri smart air-filter, water-spray, and pollution-monitor dashboard & simulator",
+  "scripts": {
+    "dev": "concurrently -n SERVER,WEB -c cyan,green \"npm --prefix server run dev\" \"npm --prefix web run dev\"",
+    "build": "npm --prefix server run build && npm --prefix web run build",
+    "test": "npm --prefix server run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

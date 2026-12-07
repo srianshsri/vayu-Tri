@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+server/node_modules/
+web/node_modules/
+
+# Build outputs
+dist/
+server/dist/
+web/dist/
+*.tsbuildinfo
+
+# PlatformIO
+firmware/.pio/
+.pio/
+
+# Logs & Environment
+*.log
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
